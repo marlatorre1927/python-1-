@@ -24,6 +24,7 @@ def mostrar_menu():
     print("3.Dividir")
     print("4.Restar")
     print("5.Salir")
+    print("6.Extra")
 
 while True:
     try:
@@ -53,7 +54,10 @@ while True:
         elif op==5:
             print("Adios")
             break
-
+        
+        elif op==6:
+            print("***EASTER EGG DESBLOQUEADO***")
+        
         else:
             print("Eleccion invalida")
     
